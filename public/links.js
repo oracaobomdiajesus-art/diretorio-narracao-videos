@@ -18,6 +18,27 @@ const PAINEL = [
     ],
   },
   {
+    titulo: "Notebooks (Colab)",
+    icone: "🧪",
+    links: [
+      { nome: "Pasta Colab Notebooks", desc: "Drive · todos os notebooks", url: "https://drive.google.com/drive/folders/1ria_bZb6L7a9zr04PI4S1EkLc8A3H16r" },
+      { nome: "⭐ youtube_srt_with_cookies", desc: "Legendas do YouTube (favorito)", url: "https://colab.research.google.com/drive/1RTj7ardBeuMUkEe7eE07hqJXn4M3vlgF" },
+      { nome: "youtube_srt_with_cookies", desc: "Cópia · 26/08", url: "https://colab.research.google.com/drive/1ly4FurNf2ff7BYOQ2fSGw2bZdznoUseP" },
+      { nome: "youtube_srt_simples", desc: "Legendas · 26/08", url: "https://colab.research.google.com/drive/18GtowgEPdtKkcmO8yzHXW50ha2cwHxbx" },
+      { nome: "youtube_srt_simple", desc: "Legendas · 26/08", url: "https://colab.research.google.com/drive/1yKyAF0p1TIW7yhcs14uN61UkzEJafO53" },
+      { nome: "youtube_srt_complete", desc: "Legendas · 26/08", url: "https://colab.research.google.com/drive/18fIxKjvuDyDTRiJQmE2Suc6gWl2vx3v5" },
+      { nome: "youtube_srt_with_jump", desc: "Legendas · 26/08", url: "https://colab.research.google.com/drive/1nCpEvG1DVfkcB8RHlGJNCI2GCdq-qHYl" },
+      { nome: "youtube_srt_auto", desc: "Legendas · 26/08", url: "https://colab.research.google.com/drive/1RDJlnK5L6MvDqP1u2i_Iuou4r5i893Po" },
+      { nome: "youtube_srt_final2", desc: "Legendas · 26/08", url: "https://colab.research.google.com/drive/1rZxv84KTCkbT141nZx_5P3ygBzcLosWB" },
+      { nome: "player_legendas", desc: "Player com legendas · 26/08", url: "https://colab.research.google.com/drive/11zIkq1K5hYUQw0x4pFIc0mqtRQQgNaad" },
+      { nome: "match-cena-roteiro", desc: "Cenas x roteiro · 13/08", url: "https://colab.research.google.com/drive/1VhBjMWfNES-wmtARvaAT9NYe3RCfjjmD" },
+      { nome: "transcrever_video", desc: "Transcrição · 03/08 (versão mais nova)", url: "https://colab.research.google.com/drive/1KUMMIYAv5iqEVFkzS_cOcfJOsAIZVOhR" },
+      { nome: "transcrever_video", desc: "Transcrição · 03/08", url: "https://colab.research.google.com/drive/1HKWyZjJ9MHoXdhfFgztytI-RbT8z8CXH" },
+      { nome: "transcrever_video-1", desc: "Transcrição · 03/08", url: "https://colab.research.google.com/drive/1gm_oR7mYSQ9y3vp75o7CXzovD0YlDp6R" },
+      { nome: "transcrever_video", desc: "Transcrição · 03/08 (primeira)", url: "https://colab.research.google.com/drive/1mzl4MM8jt8aRzPWyROj6zTkupyON6qTH" },
+    ],
+  },
+  {
     titulo: "Roteiro",
     icone: "✍️",
     links: [
