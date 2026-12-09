@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel · Narração de Vídeos</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Painel de trabalho</h1>
+      <p class="sub">Canal de narração de histórias</p>
+    </div>
+    <input id="busca" type="search" placeholder="Buscar atalho…" aria-label="Buscar atalho">
+  </header>
+  <main id="painel"></main>
+  <footer>Para mudar os atalhos, edite o arquivo <code>links.js</code> no GitHub.</footer>
+  <script src="links.js"></script>
+  <script>
+    const painel = document.getElementById("painel");
+    const busca = document.getElementById("busca");
+    function dominio(url) { try { return new URL(url).hostname; } catch { return ""; } }
+    function desenhar(filtro = "") {
+      const f = filtro.trim().toLowerCase();
+      painel.innerHTML = "";
+      for (const cat of PAINEL) {
+        const links = cat.links.filter(l => !f || (l.nome + " " + (l.desc || "") + " " + cat.titulo).toLowerCase().includes(f));
+        if (!links.length) continue;
+        const sec = document.createElement("section");
+        sec.innerHTML = `<h2><span>${cat.icone}</span>${cat.titulo}</h2><div class="grade"></div>`;
+        const grade = sec.querySelector(".grade");
+        for (const l of links) {
+          const a = document.createElement("a");
+          a.className = "card"; a.href = l.url; a.target = "_blank"; a.rel = "noopener";
+          a.innerHTML = `<img alt="" loading="lazy" src="https://www.google.com/s2/favicons?sz=64&domain=${dominio(l.url)}"><div><strong></strong><small></small></div>`;
+          a.querySelector("strong").textContent = l.nome;
+          a.querySelector("small").textContent = l.desc || "";
+          grade.appendChild(a);
+        }
+        painel.appendChild(sec);
+      }
+      if (!painel.children.length) painel.innerHTML = `<p class="vazio">Nenhum atalho encontrado.</p>`;
+    }
+    busca.addEventListener("input", e => desenhar(e.target.value));
+    desenhar();
+  </script>
+</body>
+</html>
