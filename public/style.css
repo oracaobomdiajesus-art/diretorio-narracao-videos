@@ -58,6 +58,5 @@ details[open] summary h2::after { content: "▾ esconder"; }
 .tag.conta { background: #5c8ac922; color: #8fb3e6; }
 .tag.velho { background: #ffffff12; color: var(--suave); }
 .passo { width: 32px; height: 32px; border-radius: 50%; background: var(--destaque); color: #1a1405; font-weight: 700; display: grid; place-items: center; flex-shrink: 0; }
-.card.pendente { border-style: dashed; border-color: #b4573d; cursor: default; }
-.card.pendente:hover { transform: none; background: var(--card); border-color: #b4573d; }
-.selo { font-size: .62rem; font-weight: 700; letter-spacing: .5px; color: #ffb199; background: #b4573d33; border: 1px solid #b4573d; border-radius: 6px; padding: 3px 6px; flex-shrink: 0; }
+.card.pendente { opacity: .6; cursor: default; }
+.card.pendente:hover { transform: none; background: var(--card); border-color: var(--borda); }

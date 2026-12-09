@@ -28,7 +28,6 @@ const PAINEL = [
       { nome: "Planilha da Rotina", desc: "Tarefas do canal: Hoje, Desempenho e Programação.", url: "https://docs.google.com/spreadsheets/d/1oALEbaVRbBNEB9bH-M5uEdz1Q8PXLQXJS-1TLHjHe_E/edit" },
       { nome: "LEIA-ME da Rotina", desc: "Como instalar e usar o app de rotina.", url: "https://docs.google.com/document/d/11qLcDbYiB8XCwzL5LeLKuzJAzQhWXCdT6DL_xCznByw/edit" },
       { nome: "Lista oficial de 20 cores", desc: "As cores das classes gramaticais da legenda (Bíblia Poliglota).", url: "https://docs.google.com/document/d/18HSnN5HuBMCv56Fpart04N8G6MZbnE7tBlEAblWQmyY/edit" },
-      { nome: "Central de decisão de cores", desc: "Página para decidir as cores de cada classe gramatical. Ainda não está hospedada: falta publicar e colocar o link aqui.", pendente: true },
     ],
   },
   {
@@ -38,7 +37,6 @@ const PAINEL = [
       { nome: "Pasta do projeto", desc: "Pasta principal no Drive", url: "https://drive.google.com/drive/folders/1hwF2F2n3AZn9lnpxK60yrwvGFv46_kgm" },
       { nome: "Rotina do canal", desc: "Pasta da rotina de produção", url: "https://drive.google.com/drive/folders/17NOGuZuWRq4I8V61PoU8MIAy622jXfFK" },
       { nome: "Dark NH", desc: "Pasta Narração de Histórias", url: "https://drive.google.com/drive/folders/1lKZw6YEVZ1-aRyRrjXPDS5LRqzmKe09Q" },
-      { nome: "Pendências", desc: "Lista de tarefas manuais", url: "https://docs.google.com/document/d/1jmdWQHGBecOaKGYABCo6UdyI1U7TqNFvnfeYyXQeVmQ/edit" },
       { nome: "Notion", desc: "Página do projeto", url: "https://app.notion.com/p/431c3f94085f81a292aefc095ae88852" },
       { nome: "Resumo geral do fluxo", desc: "Como o fluxo está organizado, status e decisões (set/2026)", url: "https://docs.google.com/document/d/1HTi9WSGiOIRuQQxwitdtho1OSSFxOppv6klCZQRGvZk/edit" },
       { nome: "Planilha do diretório", desc: "Todas as etapas e links do fluxo, com status", url: "https://docs.google.com/spreadsheets/d/1NET1K_i9dj8xoXx3S2YJtymo0BkKkea1dp-QHYQQqGE/edit" },
@@ -266,6 +264,15 @@ const PAINEL = [
       { nome: "Pasta Dark NPOS Bom dia Jesus", desc: "Pasta antiga do canal", url: "https://drive.google.com/drive/folders/1DFCx-FE42aCAv5DktIVCrC26Iz4qpESn", tag: "arquivado" },
       { nome: "Pasta Dark NPOS AlanaBdMorais", desc: "Pasta antiga do canal", url: "https://drive.google.com/drive/folders/1usZn-xZa2hCKXEyTEqf_wz0KwS2KysQD", tag: "arquivado · conta alanabdmorais" },
       { nome: "Pasta Diretório Dark NPOS", desc: "Diretório antigo", url: "https://drive.google.com/drive/folders/1tT1MMcGU_e_TLyv8dZLW0gUQSjUHYwdu", tag: "arquivado" },
+    ],
+  },
+  {
+    titulo: "Anotações",
+    icone: "📝",
+    recolhido: true,
+    links: [
+      { nome: "Lista de tarefas", desc: "Coisas para fazer à mão no projeto", url: "https://docs.google.com/document/d/1jmdWQHGBecOaKGYABCo6UdyI1U7TqNFvnfeYyXQeVmQ/edit" },
+      { nome: "Central de decisão de cores", desc: "Página para decidir as cores de cada classe gramatical.", tag: "sem link ainda", pendente: true },
     ],
   },
 ];
