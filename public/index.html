@@ -28,13 +28,15 @@
       for (const cat of PAINEL) {
         const links = cat.links.filter(l => !f || (l.nome + " " + (l.desc || "") + " " + cat.titulo).toLowerCase().includes(f));
         if (!links.length) continue;
-        const sec = document.createElement("section");
-        sec.innerHTML = `<h2><span>${cat.icone}</span>${cat.titulo}</h2><div class="grade"></div>`;
+        const sec = document.createElement(cat.recolhido && !f ? "details" : "section");
+        const tit = `<span>${cat.icone}</span>${cat.titulo} <em>${links.length}</em>`;
+        sec.innerHTML = cat.recolhido && !f ? `<summary><h2>${tit}</h2></summary><div class="grade"></div>` : `<h2>${tit}</h2><div class="grade"></div>`;
         const grade = sec.querySelector(".grade");
         for (const l of links) {
           const a = document.createElement("a");
           a.className = "card"; a.href = l.url; a.target = "_blank"; a.rel = "noopener";
           a.innerHTML = `<img alt="" loading="lazy" src="https://www.google.com/s2/favicons?sz=64&domain=${dominio(l.url)}"><div><strong></strong><small></small></div>`;
+          if (l.tag) { const t = document.createElement("span"); t.className = "tag" + (l.tag.includes("teste") ? " teste" : l.tag.includes("conta") ? " conta" : " velho"); t.textContent = l.tag; a.querySelector("div").appendChild(t); }
           a.querySelector("strong").textContent = l.nome;
           a.querySelector("small").textContent = l.desc || "";
           grade.appendChild(a);

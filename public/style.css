@@ -47,3 +47,13 @@ footer code { color: var(--destaque); }
   .grade { grid-template-columns: 1fr 1fr; gap: 10px; }
   .card { flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px; }
 }
+h2 em { font-style: normal; font-size: .75rem; color: var(--suave); background: #ffffff10; padding: 1px 7px; border-radius: 9px; letter-spacing: 0; }
+details { margin-top: 26px; }
+summary { cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary h2::after { content: "▸ mostrar"; font-size: .75rem; letter-spacing: 0; text-transform: none; margin-left: 6px; }
+details[open] summary h2::after { content: "▾ esconder"; }
+.tag { display: inline-block; margin-top: 6px; font-size: .7rem; padding: 2px 8px; border-radius: 9px; }
+.tag.teste { background: #c9a45c22; color: var(--destaque); }
+.tag.conta { background: #5c8ac922; color: #8fb3e6; }
+.tag.velho { background: #ffffff12; color: var(--suave); }
