@@ -6,6 +6,29 @@
 // ============================================================
 const PAINEL = [
   {
+    titulo: "Fluxo de produção (do roteiro ao vídeo)",
+    icone: "🧭",
+    links: [
+      { passo: 1, nome: "Roteiro e texto", desc: "Escrever ou revisar a história no Claude.", url: "https://claude.ai" },
+      { passo: 2, nome: "Narração", desc: "Gerar a voz por IA no ElevenLabs.", url: "https://elevenlabs.io/app" },
+      { passo: 3, nome: "Legenda do YouTube / transcrição", desc: "Baixar a legenda pronta ou transcrever o áudio.", url: "https://colab.research.google.com/drive/KUMMIYAv5iqEVFkzS_cOcfJOsAIZVOhR" },
+      { passo: 4, nome: "Banco de cenas Pixabay", desc: "Descrever vídeos e imagens do estoque com IA (tags e cena).", url: "https://colab.research.google.com/drive/1VhBjMWfNES-wmtARvaAT9NYe3RCfjjmD" },
+      { passo: 5, nome: "Vídeo base com versículo", desc: "Monta o vídeo base com imagem e versículo.", url: "https://colab.research.google.com/drive/1Fmxr29KaoKZYjPxBaYfHsA7vqv9NAnB-" },
+      { passo: 6, nome: "Gerar legenda multicolor", desc: "Classifica as palavras por cor e cria o arquivo .ass.", url: "https://colab.research.google.com/drive/1vCtT7CElialNll3VfuiejQjVZ2DUXptJ" },
+      { passo: 7, nome: "Queimar legenda no vídeo", desc: "Aplica a legenda colorida (depois de revisar o .ass).", url: "https://colab.research.google.com/drive/1q4N4Pd4y5lj--qEVEEuTP-BtaZ6sGbsr" },
+      { passo: 8, nome: "Publicar", desc: "Enviar no YouTube Studio.", url: "https://studio.youtube.com" },
+    ],
+  },
+  {
+    titulo: "Rotina e organização",
+    icone: "✅",
+    links: [
+      { nome: "Planilha da Rotina", desc: "Tarefas do canal: Hoje, Desempenho e Programação.", url: "https://docs.google.com/spreadsheets/d/1oALEbaVRbBNEB9bH-M5uEdz1Q8PXLQXJS-1TLHjHe_E/edit" },
+      { nome: "LEIA-ME da Rotina", desc: "Como instalar e usar o app de rotina.", url: "https://docs.google.com/document/d/11qLcDbYiB8XCwzL5LeLKuzJAzQhWXCdT6DL_xCznByw/edit" },
+      { nome: "Lista oficial de 20 cores", desc: "As cores das classes gramaticais da legenda (Bíblia Poliglota).", url: "https://docs.google.com/document/d/18HSnN5HuBMCv56Fpart04N8G6MZbnE7tBlEAblWQmyY/edit" },
+    ],
+  },
+  {
     titulo: "Projeto",
     icone: "📁",
     links: [
@@ -42,6 +65,34 @@ const PAINEL = [
       { nome: "YouTube + legenda sincronizada", desc: "Versão marcada como \"Funciona!\": legenda sincronizada com o vídeo.", url: "https://colab.research.google.com/drive/1rZxv84KTCkbT141nZx_5P3ygBzcLosWB" },
       { nome: "Legendas passando sozinhas", desc: "Cola o SRT e as legendas vão passando na tela sozinhas.", url: "https://colab.research.google.com/drive/1RDJlnK5L6MvDqP1u2i_Iuou4r5i893Po" },
       { nome: "Legendas sozinhas + pular tempo", desc: "Igual ao anterior, mas deixa escolher em que minuto começar.", url: "https://colab.research.google.com/drive/1nCpEvG1DVfkcB8RHlGJNCI2GCdq-qHYl" },
+    ],
+  },
+  {
+    titulo: "Notebooks · banco de cenas Pixabay",
+    icone: "🖼️",
+    links: [
+      { nome: "Pasta dos notebooks do projeto", desc: "Drive · pasta notebooks (legenda, Bíblia, Pixabay).", url: "https://drive.google.com/drive/folders/1AYHaL3K_EPxKcngdgMa6m7NMR5Q4u9wl" },
+      { nome: "Descrever imagens (pixabay-image-descriptions)", desc: "Preenche tags e descrição das imagens do estoque com IA.", url: "https://colab.research.google.com/drive/1AI3CVW0jQRXZmFSCeIfucMJ6iivlbpKH" },
+      { nome: "Descrever vídeos (pixabay-video-descriptions)", desc: "Preenche tags e descrição dos vídeos do estoque com IA.", url: "https://colab.research.google.com/drive/1kTeZ-5xzRGSVs4xYosQdfhrRoEklT8tw" },
+      { nome: "Semear estoque de imagens", desc: "Busca imagens no Pixabay para eventos bíblicos sem cobertura.", url: "https://colab.research.google.com/drive/1zgRcD46bqcLj74ohKWud2RXAdpfJduZk" },
+      { nome: "Semear estoque · Bíblia completa", desc: "Mesma lógica, para rodar a Bíblia inteira de uma vez.", url: "https://colab.research.google.com/drive/1iQyd1yZysG9AI9b8CXJjN35LdRzq8-OI" },
+    ],
+  },
+  {
+    titulo: "Notebooks · legenda multicolor",
+    icone: "🌈",
+    links: [
+      { nome: "Gerar legenda multicolor", desc: "5 idiomas: classifica cada palavra por cor e gera o .ass.", url: "https://colab.research.google.com/drive/1vCtT7CElialNll3VfuiejQjVZ2DUXptJ" },
+      { nome: "Gerar legenda multicolor · chinês", desc: "Versão com 6 idiomas (inclui chinês).", url: "https://colab.research.google.com/drive/1wLFG-1jW8KrW-21CafX5oRhHTTJpVNha" },
+      { nome: "Queimar legenda multicolor", desc: "Serve para as duas versões; grava o vídeo final.", url: "https://colab.research.google.com/drive/1q4N4Pd4y5lj--qEVEEuTP-BtaZ6sGbsr" },
+      { nome: "Vídeo base com imagem e versículo", desc: "Cria o vídeo de fundo antes de queimar a legenda.", url: "https://colab.research.google.com/drive/1Fmxr29KaoKZYjPxBaYfHsA7vqv9NAnB-" },
+    ],
+  },
+  {
+    titulo: "Manutenção",
+    icone: "🔧",
+    links: [
+      { nome: "Sincronizar GitHub → Drive", desc: "Rode sempre que o repositório mudar, para o Drive não ficar com código velho.", url: "https://colab.research.google.com/drive/1M7qJ4lZyMWpkCPDCjUU6KWYoRtozW_Pn" },
     ],
   },
   {

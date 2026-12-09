@@ -37,6 +37,7 @@ h2 span { font-size: 1.1rem; }
 .card img { width: 32px; height: 32px; border-radius: 8px; background: #fff1; padding: 4px; flex-shrink: 0; }
 .card strong { display: block; font-size: 1rem; }
 .card small { display: block; color: var(--suave); font-size: .82rem; margin-top: 2px; }
+.passo { width: 32px; height: 32px; border-radius: 50%; background: var(--destaque); color: #1a1405; font-weight: 700; display: grid; place-items: center; flex-shrink: 0; }
 .vazio { color: var(--suave); text-align: center; margin-top: 40px; }
 footer { max-width: 1100px; margin: 0 auto; padding: 20px; color: var(--suave); font-size: .8rem; text-align: center; }
 footer code { color: var(--destaque); }
