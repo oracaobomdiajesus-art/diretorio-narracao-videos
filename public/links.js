@@ -3,9 +3,34 @@
 //  Cada categoria tem um título, um ícone e uma lista de links.
 //  Para adicionar um link, copie uma linha { ... } e troque
 //  o nome, a descrição e o endereço (url).
+//  "passo" numera o card; "pendente: true" marca algo sem link ainda.
 //  "tag" é opcional: aparece como etiqueta (ex.: "em teste").
 // ============================================================
 const PAINEL = [
+  {
+    titulo: "Fluxo de produção (do roteiro ao vídeo)",
+    icone: "🧭",
+    links: [
+      { passo: 1, nome: "Roteiro e texto", desc: "Escrever ou revisar a história no Claude.", url: "https://claude.ai" },
+      { passo: 2, nome: "Narração", desc: "Gerar a voz por IA no ElevenLabs.", url: "https://elevenlabs.io/app" },
+      { passo: 3, nome: "Legenda do YouTube / transcrição", desc: "Baixar a legenda pronta ou transcrever o áudio.", url: "https://colab.research.google.com/drive/1KUMMIYAv5iqEVFkzS_cOcfJOsAIZVOhR" },
+      { passo: 4, nome: "Banco de cenas Pixabay", desc: "Descrever vídeos e imagens do estoque com IA (tags e cena).", url: "https://colab.research.google.com/drive/1VhBjMWfNES-wmtARvaAT9NYe3RCfjjmD" },
+      { passo: 5, nome: "Vídeo base com versículo", desc: "Monta o vídeo base com imagem e versículo.", url: "https://colab.research.google.com/drive/1Fmxr29KaoKZYjPxBaYfHsA7vqv9NAnB-" },
+      { passo: 6, nome: "Gerar legenda multicolor", desc: "Classifica as palavras por cor e cria o arquivo .ass.", url: "https://colab.research.google.com/drive/1vCtT7CElialNll3VfuiejQjVZ2DUXptJ" },
+      { passo: 7, nome: "Queimar legenda no vídeo", desc: "Aplica a legenda colorida (depois de revisar o .ass).", url: "https://colab.research.google.com/drive/1q4N4Pd4y5lj--qEVEEuTP-BtaZ6sGbsr" },
+      { passo: 8, nome: "Publicar", desc: "Enviar no YouTube Studio.", url: "https://studio.youtube.com" },
+    ],
+  },
+  {
+    titulo: "Rotina e organização",
+    icone: "✅",
+    links: [
+      { nome: "Planilha da Rotina", desc: "Tarefas do canal: Hoje, Desempenho e Programação.", url: "https://docs.google.com/spreadsheets/d/1oALEbaVRbBNEB9bH-M5uEdz1Q8PXLQXJS-1TLHjHe_E/edit" },
+      { nome: "LEIA-ME da Rotina", desc: "Como instalar e usar o app de rotina.", url: "https://docs.google.com/document/d/11qLcDbYiB8XCwzL5LeLKuzJAzQhWXCdT6DL_xCznByw/edit" },
+      { nome: "Lista oficial de 20 cores", desc: "As cores das classes gramaticais da legenda (Bíblia Poliglota).", url: "https://docs.google.com/document/d/18HSnN5HuBMCv56Fpart04N8G6MZbnE7tBlEAblWQmyY/edit" },
+      { nome: "Central de decisão de cores", desc: "Página para decidir as cores de cada classe gramatical. Ainda não está hospedada: falta publicar e colocar o link aqui.", pendente: true },
+    ],
+  },
   {
     titulo: "Projeto",
     icone: "📁",
