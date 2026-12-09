@@ -26,6 +26,7 @@ const PAINEL = [
       { nome: "Planilha da Rotina", desc: "Tarefas do canal: Hoje, Desempenho e Programação.", url: "https://docs.google.com/spreadsheets/d/1oALEbaVRbBNEB9bH-M5uEdz1Q8PXLQXJS-1TLHjHe_E/edit" },
       { nome: "LEIA-ME da Rotina", desc: "Como instalar e usar o app de rotina.", url: "https://docs.google.com/document/d/11qLcDbYiB8XCwzL5LeLKuzJAzQhWXCdT6DL_xCznByw/edit" },
       { nome: "Lista oficial de 20 cores", desc: "As cores das classes gramaticais da legenda (Bíblia Poliglota).", url: "https://docs.google.com/document/d/18HSnN5HuBMCv56Fpart04N8G6MZbnE7tBlEAblWQmyY/edit" },
+      { nome: "Central de decisão de cores", desc: "Página para decidir as cores de cada classe gramatical. Ainda não está hospedada: falta publicar e colocar o link aqui.", pendente: true },
     ],
   },
   {

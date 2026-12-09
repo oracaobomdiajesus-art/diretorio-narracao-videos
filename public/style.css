@@ -48,3 +48,7 @@ footer code { color: var(--destaque); }
   .grade { grid-template-columns: 1fr 1fr; gap: 10px; }
   .card { flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px; }
 }
+
+.card.pendente { border-style: dashed; border-color: #b4573d; cursor: default; }
+.card.pendente:hover { transform: none; background: var(--card); border-color: #b4573d; }
+.selo { font-size: .62rem; font-weight: 700; letter-spacing: .5px; color: #ffb199; background: #b4573d33; border: 1px solid #b4573d; border-radius: 6px; padding: 3px 6px; flex-shrink: 0; }
